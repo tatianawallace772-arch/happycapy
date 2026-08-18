@@ -1,0 +1,20 @@
+{
+  "name": "wild-horizon",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Wild Horizon — an open-world tribute to Breath of the Wild, playable in the browser. Climb, glide, fight, and explore a procedurally generated wild.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "jsdom": "^30.0.1",
+    "playwright": "^1.62.1",
+    "vite": "^5.4.0"
+  }
+}
